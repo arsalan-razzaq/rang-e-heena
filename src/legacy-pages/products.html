@@ -1,0 +1,431 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | Rang E Henna</title>
+  <meta name="description" content="Browse Rang E Henna cones, bundles, and gift packs.">
+  <meta name="theme-color" content="#f7f2ea">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/site.css">
+</head>
+<body data-page="products">
+  <div class="topbar">
+    <div class="container">
+      <span>Product Catalog</span>
+      <span>Retail and event orders accepted with fast dispatch</span>
+    </div>
+  </div>
+
+  <header class="nav-wrap">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html" aria-label="Rang E Henna home">
+          <img src="images/logo.png" alt="Rang E Henna logo">
+        </a>
+
+        <nav class="links" aria-label="Primary navigation">
+          <a class="nav-link" data-link="home" href="index.html">Home</a>
+          <a class="nav-link" data-link="products" href="products.html">Products</a>
+          <a class="nav-link" data-link="about" href="about.html">About</a>
+          <a class="nav-link" data-link="contact" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="actions">
+          <a class="btn btn-soft auth-link" href="#">Accounts</a>
+          <a class="btn btn-icon" href="#" aria-label="Open cart">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3 5h2l2.1 10.1a1 1 0 0 0 1 .8h8.7a1 1 0 0 0 1-.8L20 8H7"></path>
+              <circle cx="10" cy="19" r="1.4"></circle>
+              <circle cx="17" cy="19" r="1.4"></circle>
+            </svg>
+          </a>
+          <button id="menuBtn" class="menu" type="button" aria-expanded="false" aria-label="Open menu">+</button>
+        </div>
+      </div>
+
+      <div id="mobileMenu" class="mobile">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="catalog-hero">
+      <div class="container catalog-hero__grid">
+        <article class="catalog-hero__copy reveal">
+          <span class="eyebrow"><i></i>Premium Catalog Experience</span>
+          <h1 class="h1">Explore Every Product With Smart Filters And Fast Ordering</h1>
+          <p>Bridal cones, daily-use blends, event bundles, and gift-ready packs are available in one place. Use search, filters, and sorting to shortlist exactly what you need.</p>
+          <div class="catalog-hero__actions">
+            <a class="btn btn-main" href="#catalogFilters">Browse Products</a>
+            <a class="btn btn-soft" href="contact.html">Talk To Team</a>
+          </div>
+          <div class="catalog-kpi-grid">
+            <article class="catalog-kpi"><strong>40+</strong><span>Catalog Variants</span></article>
+            <article class="catalog-kpi"><strong>24h</strong><span>Order Response</span></article>
+            <article class="catalog-kpi"><strong>98%</strong><span>Repeat Buyers</span></article>
+          </div>
+        </article>
+
+        <aside class="catalog-hero__panel reveal">
+          <h2>Why Buyers Prefer This Catalog</h2>
+          <ul class="catalog-panel-list">
+            <li>Quick product search by name and use-case.</li>
+            <li>Category + price filtering for faster shortlisting.</li>
+            <li>Direct WhatsApp ordering from each product card.</li>
+            <li>Designed for both personal and event-scale buyers.</li>
+          </ul>
+          <div class="catalog-panel-foot">
+            <span>Need bulk pricing?</span>
+            <a href="contact.html">Request wholesale slabs</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="catalogFilters" class="catalog-section">
+      <div class="container">
+        <header class="section-head reveal">
+          <div>
+            <h2>Complete Product Catalog</h2>
+            <p>Use the filters, compare cards, and place direct orders for your preferred products.</p>
+          </div>
+          <span class="pill">Smart Catalog</span>
+        </header>
+
+        <div class="catalog-filter-shell reveal">
+          <div class="catalog-search">
+            <label for="catalogSearch">Search Product</label>
+            <input id="catalogSearch" type="search" placeholder="Type product name (e.g. Bridal, Gift, Daily)">
+          </div>
+
+          <div class="catalog-selects">
+            <div class="catalog-field">
+              <label for="priceFilter">Price Range</label>
+              <select id="priceFilter">
+                <option value="all">All Prices</option>
+                <option value="under-500">Under PKR 500</option>
+                <option value="500-1000">PKR 500 - PKR 1,000</option>
+                <option value="1000-5000">PKR 1,000 - PKR 5,000</option>
+                <option value="above-5000">Above PKR 5,000</option>
+              </select>
+            </div>
+            <div class="catalog-field">
+              <label for="sortFilter">Sort By</label>
+              <select id="sortFilter">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </div>
+            <button id="clearFilters" class="btn btn-soft filter-reset" type="button">Reset Filters</button>
+          </div>
+
+          <div class="filters" role="tablist" aria-label="Product category filters">
+            <button class="filter active" type="button" data-filter="all">All Products</button>
+            <button class="filter" type="button" data-filter="bridal">Bridal</button>
+            <button class="filter" type="button" data-filter="daily">Daily Use</button>
+            <button class="filter" type="button" data-filter="bundle">Bundles</button>
+            <button class="filter" type="button" data-filter="gift">Gift Packs</button>
+          </div>
+        </div>
+
+        <div class="catalog-results-bar reveal">
+          <p id="resultsCount" class="catalog-results-count">Showing 14 products</p>
+          <p class="catalog-results-note">Tip: Set the quantity and press the direct order button on any card.</p>
+        </div>
+
+        <div class="grid-4 catalog-grid" data-product-grid>
+          <article class="product-card reveal" data-product-card data-category="bridal" data-product="Signature Bridal Cone" data-price="PKR 650 / cone" data-price-value="650">
+            <div class="card-img"><img src="images/04.jpeg" alt="Signature Bridal Cone"></div>
+            <div class="card-body">
+              <span class="badge">Bridal</span>
+              <h3>Signature Bridal Cone</h3>
+              <p>Fine-tip cone with smooth release for clean bridal motifs and darker final tone.</p>
+              <div class="meta"><span class="price">PKR 650</span><span>Per Cone</span></div>
+              <div class="qty"><label for="qty-1">Qty</label><input id="qty-1" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-card data-category="bridal" data-product="Royal Bridal Cone" data-price="PKR 690 / cone" data-price-value="690">
+            <div class="card-img"><img src="images/03.jpeg" alt="Royal Bridal Cone"></div>
+            <div class="card-body">
+              <span class="badge">Bridal</span>
+              <h3>Royal Bridal Cone</h3>
+              <p>High pigment blend with controlled flow for detailed bridal and engagement work.</p>
+              <div class="meta"><span class="price">PKR 690</span><span>Per Cone</span></div>
+              <div class="qty"><label for="qty-2">Qty</label><input id="qty-2" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-card data-category="bridal" data-product="Velvet Dark Cone" data-price="PKR 740 / cone" data-price-value="740">
+            <div class="card-img"><img src="images/02.jpeg" alt="Velvet Dark Cone"></div>
+            <div class="card-body">
+              <span class="badge">Bridal</span>
+              <h3>Velvet Dark Cone</h3>
+              <p>Dense tone formula preferred by artists for rich bridal finishing and sharp lines.</p>
+              <div class="meta"><span class="price">PKR 740</span><span>Per Cone</span></div>
+              <div class="qty"><label for="qty-3">Qty</label><input id="qty-3" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-card data-category="bridal" data-product="Artist Pro Blend Cone" data-price="PKR 820 / cone" data-price-value="820">
+            <div class="card-img"><img src="images/01.jpeg" alt="Artist Pro Blend Cone"></div>
+            <div class="card-body">
+              <span class="badge">Bridal</span>
+              <h3>Artist Pro Blend Cone</h3>
+              <p>Pro-performance cone for continuous detail sessions and steady pressure response.</p>
+              <div class="meta"><span class="price">PKR 820</span><span>Per Cone</span></div>
+              <div class="qty"><label for="qty-4">Qty</label><input id="qty-4" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-card data-category="daily" data-product="Classic Daily Cone" data-price="PKR 390 / cone" data-price-value="390">
+            <div class="card-img"><img src="images/01.jpeg" alt="Classic Daily Cone"></div>
+            <div class="card-body">
+              <span class="badge">Daily Use</span>
+              <h3>Classic Daily Cone</h3>
+              <p>Simple, reliable cone for routine home use, student practice, and quick patterns.</p>
+              <div class="meta"><span class="price">PKR 390</span><span>Per Cone</span></div>
+              <div class="qty"><label for="qty-5">Qty</label><input id="qty-5" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-card data-category="daily" data-product="Soft Flow Cone" data-price="PKR 430 / cone" data-price-value="430">
+            <div class="card-img"><img src="images/02.jpeg" alt="Soft Flow Cone"></div>
+            <div class="card-body">
+              <span class="badge">Daily Use</span>
+              <h3>Soft Flow Cone</h3>
+              <p>Light texture cone for smoother strokes and cleaner beginner-level designs.</p>
+              <div class="meta"><span class="price">PKR 430</span><span>Per Cone</span></div>
+              <div class="qty"><label for="qty-6">Qty</label><input id="qty-6" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-card data-category="daily" data-product="Quick Dry Student Cone" data-price="PKR 360 / cone" data-price-value="360">
+            <div class="card-img"><img src="images/03.jpeg" alt="Quick Dry Student Cone"></div>
+            <div class="card-body">
+              <span class="badge">Daily Use</span>
+              <h3>Quick Dry Student Cone</h3>
+              <p>Budget-friendly cone for daily learners who need faster dry-down and easy control.</p>
+              <div class="meta"><span class="price">PKR 360</span><span>Per Cone</span></div>
+              <div class="qty"><label for="qty-7">Qty</label><input id="qty-7" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-card data-category="daily" data-product="Event Practice Cone" data-price="PKR 470 / cone" data-price-value="470">
+            <div class="card-img"><img src="images/04.jpeg" alt="Event Practice Cone"></div>
+            <div class="card-body">
+              <span class="badge">Daily Use</span>
+              <h3>Event Practice Cone</h3>
+              <p>Designed for rehearsals before events, with stable release and easy pattern training.</p>
+              <div class="meta"><span class="price">PKR 470</span><span>Per Cone</span></div>
+              <div class="qty"><label for="qty-8">Qty</label><input id="qty-8" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-card data-category="bundle" data-product="Festive Family Pack" data-price="PKR 3,400 / set" data-price-value="3400">
+            <div class="card-img"><img src="images/01.jpeg" alt="Festive Family Pack"></div>
+            <div class="card-body">
+              <span class="badge">Bundle</span>
+              <h3>Festive Family Pack</h3>
+              <p>Set of 6 cones for Eid nights, family functions, and multiple-user convenience.</p>
+              <div class="meta"><span class="price">PKR 3,400</span><span>Set of 6</span></div>
+              <div class="qty"><label for="qty-9">Qty</label><input id="qty-9" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-card data-category="bundle" data-product="Event Stall Pack" data-price="PKR 6,500 / set" data-price-value="6500">
+            <div class="card-img"><img src="images/04.jpeg" alt="Event Stall Pack"></div>
+            <div class="card-body">
+              <span class="badge">Bundle</span>
+              <h3>Event Stall Pack</h3>
+              <p>Set of 12 cones optimized for stall speed, consistency, and long event use.</p>
+              <div class="meta"><span class="price">PKR 6,500</span><span>Set of 12</span></div>
+              <div class="qty"><label for="qty-10">Qty</label><input id="qty-10" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-card data-category="bundle" data-product="Salon Stock Pack" data-price="PKR 8,900 / stock pack" data-price-value="8900">
+            <div class="card-img"><img src="images/03.jpeg" alt="Salon Stock Pack"></div>
+            <div class="card-body">
+              <span class="badge">Bundle</span>
+              <h3>Salon Stock Pack</h3>
+              <p>Business-oriented multi-cone stock bundle for regular salon demand cycles.</p>
+              <div class="meta"><span class="price">PKR 8,900</span><span>Stock Pack</span></div>
+              <div class="qty"><label for="qty-11">Qty</label><input id="qty-11" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-card data-category="bundle" data-product="Wedding Counter Pack" data-price="PKR 12,500 / event pack" data-price-value="12500">
+            <div class="card-img"><img src="images/02.jpeg" alt="Wedding Counter Pack"></div>
+            <div class="card-body">
+              <span class="badge">Bundle</span>
+              <h3>Wedding Counter Pack</h3>
+              <p>Large event pack curated for wedding counters with heavy customer footfall.</p>
+              <div class="meta"><span class="price">PKR 12,500</span><span>Event Pack</span></div>
+              <div class="qty"><label for="qty-12">Qty</label><input id="qty-12" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-card data-category="gift" data-product="Classic Gift Box" data-price="PKR 4,250 / box" data-price-value="4250">
+            <div class="card-img"><img src="images/03.jpeg" alt="Classic Gift Box"></div>
+            <div class="card-body">
+              <span class="badge">Gift Pack</span>
+              <h3>Classic Gift Box</h3>
+              <p>Premium ready-to-gift box with curated cones and elegant packaging finish.</p>
+              <div class="meta"><span class="price">PKR 4,250</span><span>Per Box</span></div>
+              <div class="qty"><label for="qty-13">Qty</label><input id="qty-13" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-card data-category="gift" data-product="Premium Gift Hamper" data-price="PKR 6,900 / hamper" data-price-value="6900">
+            <div class="card-img"><img src="images/02.jpeg" alt="Premium Gift Hamper"></div>
+            <div class="card-body">
+              <span class="badge">Gift Pack</span>
+              <h3>Premium Gift Hamper</h3>
+              <p>Luxury gifting hamper built for festive launches, bridal gifting, and premium clients.</p>
+              <div class="meta"><span class="price">PKR 6,900</span><span>Per Hamper</span></div>
+              <div class="qty"><label for="qty-14">Qty</label><input id="qty-14" data-qty type="number" min="1" value="1"></div>
+              <div class="product-actions"><button class="btn btn-main" data-order-button type="button">Order</button></div>
+            </div>
+          </article>
+        </div>
+
+        <div id="catalogEmptyState" class="catalog-empty is-hidden">
+          <h3>No products matched your filters</h3>
+          <p>Adjust your search term or price range, or use Reset to view the full catalog again.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-journey">
+      <div class="container">
+        <header class="section-head reveal">
+          <div>
+            <h2>How We Handle Every Order</h2>
+            <p>Short workflow for smooth ordering from selection to delivery update.</p>
+          </div>
+          <span class="pill">Order Path</span>
+        </header>
+        <div class="catalog-journey__rail">
+          <article class="catalog-journey__item reveal">
+            <strong>01</strong>
+            <h3>Choose Products</h3>
+            <p>Use smart filters to shortlist exact items and set quantities.</p>
+          </article>
+          <article class="catalog-journey__item reveal">
+            <strong>02</strong>
+            <h3>Confirm On WhatsApp</h3>
+            <p>Pressing the order button automatically opens a message with product details.</p>
+          </article>
+          <article class="catalog-journey__item reveal">
+            <strong>03</strong>
+            <h3>Dispatch And Tracking</h3>
+            <p>After confirmation, packing, dispatch, and tracking updates are shared directly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-benefits">
+      <div class="container">
+        <header class="section-head reveal">
+          <div>
+            <h2>Built For Retail And Event Buyers</h2>
+            <p>Catalog structure is optimized for both small personal orders and high-volume requirements.</p>
+          </div>
+          <span class="pill">Buying Confidence</span>
+        </header>
+        <div class="grid-3">
+          <article class="info-card reveal">
+            <h3>Performance Consistency</h3>
+            <p>Texture and flow performance are kept stable in every batch to support confident repeat ordering.</p>
+          </article>
+          <article class="info-card reveal">
+            <h3>Fast Coordination</h3>
+            <p>Pricing, quantity planning, and delivery-city confirmations are handled quickly on WhatsApp.</p>
+          </article>
+          <article class="info-card reveal">
+            <h3>Flexible For Scale</h3>
+            <p>From single cones to large event packs, catalog options support every buyer type.</p>
+          </article>
+        </div>
+
+        <div class="band reveal">
+          <div>
+            <h3>Need Help Choosing The Right Quantity?</h3>
+            <p>The team recommends the best product mix based on your event size and budget.</p>
+          </div>
+          <a class="btn btn-dark" href="contact.html">Get Order Help</a>
+        </div>
+
+        <div class="catalog-page-cta reveal">
+          <div class="catalog-page-cta__copy">
+            <p class="catalog-page-cta__kicker">Dedicated WhatsApp Desk</p>
+            <h3>Get Latest Catalog And Bulk Rates In One Message</h3>
+            <p>If you are a reseller, salon, or event organizer, dedicated support and volume slabs are available.</p>
+          </div>
+          <div class="catalog-page-cta__actions">
+            <a class="btn btn-main" href="https://wa.me/923108501715?text=Hello%20Rang%20E%20Henna%20Team%2C%20please%20share%20the%20latest%20catalog%20and%20bulk%20rates.">Request Bulk Rates</a>
+            <a class="btn btn-soft" href="contact.html">Discuss Requirement</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Rang E Henna</h3>
+          <p>Reliable henna products with stable blend quality for everyday buyers and business owners.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <p><a href="index.html">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a></p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>WhatsApp: +92 310 8501715<br>Email: info@rangehenna.com<br>Karachi, Pakistan</p>
+        </div>
+      </div>
+      <div class="copy">
+        <span>Copyright <span id="year"></span> Rang E Henna. All rights reserved.</span>
+        <span>Prices can vary by volume and city</span>
+      </div>
+    </div>
+  </footer>
+
+  <a id="floatWa" class="float-wa" href="#" aria-label="Order on WhatsApp"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 8.018 0C3.642 0 .079 3.563.079 7.942c0 1.4.366 2.773 1.06 3.983L0 16l4.191-1.1a7.9 7.9 0 0 0 3.826.977h.003c4.376 0 7.938-3.563 7.938-7.942a7.9 7.9 0 0 0-2.357-5.609M8.021 14.548h-.002a6.57 6.57 0 0 1-3.345-.92l-.24-.144-2.486.652.665-2.428-.156-.249a6.54 6.54 0 0 1-1.004-3.506c.001-3.627 2.957-6.579 6.588-6.579a6.56 6.56 0 0 1 4.666 1.936 6.56 6.56 0 0 1 1.928 4.674c-.001 3.627-2.957 6.578-6.588 6.578"/><path d="M11.815 10.588c-.198-.099-1.17-.578-1.353-.643-.182-.066-.315-.099-.448.099-.132.198-.513.643-.63.775-.116.132-.231.149-.429.05-.197-.1-.833-.307-1.588-.98-.588-.524-.985-1.17-1.1-1.367-.116-.198-.012-.305.087-.404.09-.089.198-.231.297-.347.1-.116.132-.198.198-.33.066-.132.033-.248-.017-.347-.05-.099-.448-1.08-.613-1.479-.161-.387-.324-.334-.448-.34q-.164-.007-.347-.008a.67.67 0 0 0-.479.223c-.165.178-.628.613-.628 1.495 0 .882.644 1.736.733 1.855.09.116 1.26 1.925 3.054 2.7.427.185.76.295 1.02.378.429.136.819.117 1.128.071.344-.051 1.058-.433 1.207-.85.149-.417.149-.775.116-.85-.033-.074-.182-.116-.38-.215"/></svg></a>
+
+  <script src="scripts/site.js"></script>
+</body>
+</html>
+
+
+
+
+
